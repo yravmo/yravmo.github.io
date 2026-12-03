@@ -1,0 +1,1036 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>琪棋HD免费电影院_高清电影在线观看_免费影视资源站</title>
+<meta name="description" content="琪棋HD免费电影院提供高清电影在线观看、免费影视资源与每日更新片单，涵盖动作、悬疑、科幻、剧情、动画等类型，适合喜欢在家追片的影迷按类型查找与对比片源。">
+<meta name="keywords" content="高清电影在线观看,免费影视资源,每日更新片单,电影类型分类,院线新片速递">
+<style>
+:root{
+  --bg:#0b1016;
+  --bg-soft:#111923;
+  --panel:#151f2b;
+  --panel-2:#1b2735;
+  --line:#243445;
+  --text:#e8eef5;
+  --text-2:#a7b6c6;
+  --text-3:#76889a;
+  --brand:#ff5a3c;
+  --brand-2:#ffb03a;
+  --cyan:#3fd0c9;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --max:1340px;
+  --notice-h:38px;
+  --head-h:64px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  line-height:1.7;
+  font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 12px}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+section[id],div[id]{scroll-margin-top:calc(var(--notice-h) + var(--head-h) + 12px)}
+
+/* ===== 吸顶公告条 ===== */
+.notice{
+  position:sticky;top:0;z-index:60;
+  height:var(--notice-h);
+  background:linear-gradient(90deg,#2a1420,#3a1a12 45%,#1a2430);
+  border-bottom:1px solid #3a2a2a;
+  display:flex;align-items:center;
+  font-size:13px;
+  overflow:hidden;
+}
+.notice-inner{
+  max-width:var(--max);margin:0 auto;padding:0 18px;
+  width:100%;display:flex;align-items:center;gap:12px;
+}
+.notice-tag{
+  flex:none;background:var(--brand);color:#fff;font-weight:700;
+  font-size:11px;padding:2px 8px;border-radius:4px;letter-spacing:.5px;
+}
+.notice-text{color:#f0d9c8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice-text b{color:var(--brand-2)}
+.notice-link{margin-left:auto;flex:none;color:var(--cyan);font-size:12px;white-space:nowrap}
+
+/* ===== 吸顶页头 ===== */
+.header{
+  position:sticky;top:var(--notice-h);z-index:55;
+  height:var(--head-h);
+  background:rgba(11,16,22,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  max-width:var(--max);margin:0 auto;padding:0 18px;height:100%;
+  display:flex;align-items:center;gap:22px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo-mark{width:34px;height:34px;flex:none}
+.logo-text{font-size:18px;font-weight:800;letter-spacing:.5px;white-space:nowrap}
+.logo-text em{font-style:normal;color:var(--brand)}
+.nav{display:flex;gap:4px;align-items:center;flex-wrap:nowrap;overflow:hidden}
+.nav a{
+  font-size:14px;color:var(--text-2);padding:6px 11px;border-radius:7px;
+  white-space:nowrap;transition:.18s;
+}
+.nav a:hover{color:#fff;background:var(--panel-2)}
+.head-actions{margin-left:auto;display:flex;align-items:center;gap:10px;flex:none}
+.search-wrap{position:relative}
+.search-wrap input{
+  width:190px;background:var(--panel);border:1px solid var(--line);
+  color:var(--text);border-radius:8px;padding:7px 12px;font-size:13px;
+}
+.search-wrap input::placeholder{color:var(--text-3)}
+.btn-ghost{
+  background:var(--panel);border:1px solid var(--line);color:var(--text-2);
+  padding:7px 14px;border-radius:8px;font-size:13px;transition:.18s;
+}
+.btn-ghost:hover{color:#fff;border-color:var(--brand)}
+.btn-solid{
+  background:linear-gradient(135deg,var(--brand),#e0402a);border:none;color:#fff;
+  padding:8px 16px;border-radius:8px;font-size:13px;font-weight:600;
+}
+.btn-solid:hover{filter:brightness(1.08)}
+.menu-btn{display:none;background:var(--panel);border:1px solid var(--line);color:var(--text);padding:6px 10px;border-radius:8px;font-size:16px}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line);
+  background:
+    radial-gradient(900px 380px at 78% -10%,rgba(255,90,60,.20),transparent 70%),
+    radial-gradient(700px 420px at 12% 110%,rgba(63,208,201,.12),transparent 70%),
+    linear-gradient(180deg,#0d141c,#0b1016);
+}
+.hero-inner{
+  max-width:var(--max);margin:0 auto;padding:46px 18px 42px;
+  display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:44px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;color:var(--brand-2);letter-spacing:1px;
+  border:1px solid rgba(255,176,58,.35);background:rgba(255,176,58,.08);
+  padding:4px 12px;border-radius:99px;margin-bottom:16px;
+}
+.hero h1{
+  font-size:clamp(28px,3.6vw,44px);letter-spacing:1px;
+  background:linear-gradient(100deg,#fff 30%,#ffc9a8 70%,var(--brand));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  margin-bottom:16px;
+}
+.hero-desc{color:var(--text-2);font-size:15.5px;max-width:560px;margin-bottom:22px}
+.hero-desc strong{color:#fff;font-weight:600}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap}
+.hero-stats div{display:flex;flex-direction:column}
+.hero-stats b{font-size:21px;color:#fff;letter-spacing:.5px}
+.hero-stats span{font-size:12px;color:var(--text-3)}
+.hero-visual{position:relative}
+.hero-visual .screen{
+  background:var(--panel);border:1px solid var(--line);border-radius:16px;
+  padding:12px;box-shadow:var(--shadow);
+}
+.hero-visual .screen-img{
+  width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;
+  border-radius:10px;background:#000;
+}
+.hero-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.hero-strip img{
+  width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:7px;opacity:.85;
+}
+.hero-badge{
+  position:absolute;left:-14px;bottom:64px;background:var(--brand);color:#fff;
+  font-size:12px;font-weight:700;padding:5px 12px;border-radius:99px;
+  box-shadow:0 6px 18px rgba(255,90,60,.4);
+}
+
+/* ===== 布局：三栏门户 ===== */
+.container{max-width:var(--max);margin:0 auto;padding:0 18px}
+.layout{
+  display:grid;
+  grid-template-columns:180px minmax(0,1fr) 250px;
+  gap:26px;
+  padding:30px 0 50px;
+  align-items:start;
+}
+/* 左频道索引 */
+.channels{
+  position:sticky;top:calc(var(--notice-h) + var(--head-h) + 14px);
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 12px;
+}
+.channels h2{
+  font-size:12px;color:var(--text-3);letter-spacing:2px;font-weight:600;
+  padding:0 8px 10px;border-bottom:1px solid var(--line);margin-bottom:8px;
+}
+.channels a{
+  display:flex;align-items:center;gap:8px;
+  padding:8px;border-radius:7px;font-size:13.5px;color:var(--text-2);transition:.16s;
+}
+.channels a:hover{background:var(--panel-2);color:#fff}
+.channels a .dot{width:5px;height:5px;border-radius:50%;background:var(--brand);flex:none;opacity:.7}
+
+/* 主内容 */
+.main{min-width:0}
+.block{margin-bottom:38px}
+.block-head{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:14px;
+  margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--line);
+}
+.block-head h2{font-size:19px;letter-spacing:.4px;display:flex;align-items:center;gap:9px}
+.block-head h2::before{
+  content:"";width:4px;height:17px;border-radius:2px;
+  background:linear-gradient(180deg,var(--brand),var(--brand-2));
+}
+.block-head .more{font-size:12.5px;color:var(--text-3);white-space:nowrap}
+.block-head .more:hover{color:var(--brand-2)}
+.lead{color:var(--text-2);font-size:14.5px}
+
+/* 概览 */
+.overview{
+  background:linear-gradient(160deg,var(--panel),#121b25);
+  border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;
+}
+.overview p{color:var(--text-2);font-size:14.5px}
+.overview p:last-child{margin-bottom:0}
+.overview b{color:#fff;font-weight:600}
+
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{border-color:#38506a;transform:translateY(-2px);box-shadow:var(--shadow)}
+.card-cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:#0a0f15}
+.card-cover img{width:100%;height:100%;object-fit:cover}
+.card-type{
+  position:absolute;left:8px;top:8px;background:rgba(0,0,0,.72);
+  color:var(--brand-2);font-size:11px;padding:2px 8px;border-radius:5px;
+  border:1px solid rgba(255,176,58,.35);backdrop-filter:blur(4px);
+}
+.card-score{
+  position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.72);
+  color:var(--cyan);font-size:12px;font-weight:700;padding:2px 8px;border-radius:5px;
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:15px;margin-bottom:7px;letter-spacing:.3px}
+.card-body p{font-size:12.8px;color:var(--text-2);line-height:1.62;margin-bottom:10px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:9px}
+.tag{
+  font-size:11px;color:var(--text-2);background:var(--panel-2);
+  border:1px solid var(--line);padding:1px 7px;border-radius:4px;
+}
+.card-meta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--text-3)}
+
+/* 最新更新列表 */
+.updates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.update-item{
+  display:flex;gap:11px;align-items:flex-start;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:11px 13px;transition:.16s;
+}
+.update-item:hover{background:var(--panel-2)}
+.update-time{
+  flex:none;font-size:11px;color:var(--brand-2);font-weight:700;
+  background:rgba(255,90,60,.1);border:1px solid rgba(255,90,60,.25);
+  padding:2px 6px;border-radius:4px;margin-top:2px;letter-spacing:.5px;
+}
+.update-item b{font-size:13.5px;color:#fff;font-weight:600;display:block;margin-bottom:2px}
+.update-item span{font-size:12.3px;color:var(--text-3);line-height:1.5}
+
+/* 分类入口 */
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 13px;transition:.18s;
+}
+.cat:hover{border-color:var(--brand);background:var(--panel-2)}
+.cat b{display:block;font-size:14px;margin-bottom:4px;color:#fff}
+.cat span{font-size:11.8px;color:var(--text-3);line-height:1.5}
+
+/* 深度解析 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;
+}
+.deep h3{font-size:15.5px;color:var(--brand-2);margin:20px 0 8px;letter-spacing:.4px}
+.deep h3:first-child{margin-top:0}
+.deep p{color:var(--text-2);font-size:14.3px}
+.deep ul{margin:0 0 12px;padding-left:0}
+.deep ul li{
+  color:var(--text-2);font-size:14px;padding-left:18px;position:relative;margin-bottom:6px;
+}
+.deep ul li::before{
+  content:"";position:absolute;left:4px;top:10px;width:5px;height:5px;
+  border-radius:50%;background:var(--cyan);
+}
+.deep b{color:#fff;font-weight:600}
+
+/* 体验指南 - 编号步骤 */
+.steps{counter-reset:s;display:grid;gap:12px}
+.step{
+  counter-increment:s;position:relative;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:15px 16px 15px 58px;
+}
+.step::before{
+  content:counter(s,decimal-leading-zero);
+  position:absolute;left:15px;top:14px;
+  font-size:16px;font-weight:800;color:var(--brand);
+  font-variant-numeric:tabular-nums;
+}
+.step b{display:block;font-size:14.5px;margin-bottom:4px;color:#fff}
+.step span{font-size:13.2px;color:var(--text-2);line-height:1.65}
+
+/* FAQ */
+.faq{display:grid;gap:9px}
+details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  overflow:hidden;
+}
+details[open]{border-color:#38506a}
+summary{
+  cursor:pointer;padding:13px 16px;font-size:14.2px;font-weight:600;color:#fff;
+  list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand-2);font-size:18px;font-weight:400;flex:none}
+details[open] summary::after{content:"−"}
+details p{padding:0 16px 14px;font-size:13.5px;color:var(--text-2);margin:0}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:12px 14px;
+}
+.comment-head{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.avatar{
+  width:24px;height:24px;border-radius:50%;flex:none;
+  display:flex;align-items:center;justify-content:center;
+  font-size:11px;font-weight:700;color:#0b1016;
+}
+.comment-head b{font-size:12.8px;color:var(--text)}
+.comment-head i{font-style:normal;font-size:11px;color:var(--text-3);margin-left:auto}
+.comment p{font-size:13px;color:var(--text-2);margin:0;line-height:1.62}
+
+/* 相关资讯 */
+.news{display:grid;gap:11px}
+.news-item{
+  display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:12px;transition:.16s;
+}
+.news-item:hover{background:var(--panel-2)}
+.news-item img{width:104px;height:70px;object-fit:cover;border-radius:7px;flex:none}
+.news-item b{font-size:14px;display:block;margin-bottom:3px;color:#fff}
+.news-item span{font-size:12.5px;color:var(--text-2);line-height:1.6;display:block}
+.news-item em{font-style:normal;font-size:11.5px;color:var(--text-3)}
+
+/* 相关推荐 标签索引 */
+.related-tags{display:flex;flex-wrap:wrap;gap:9px}
+.related-tags a{
+  font-size:13px;color:var(--text-2);background:var(--panel);
+  border:1px solid var(--line);padding:6px 13px;border-radius:99px;transition:.16s;
+}
+.related-tags a:hover{color:#fff;border-color:var(--brand);background:var(--panel-2)}
+
+/* 榜单 */
+.rank{display:grid;gap:8px}
+.rank-item{
+  display:flex;align-items:center;gap:12px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:10px 14px;
+}
+.rank-no{
+  font-size:15px;font-weight:800;color:var(--text-3);width:24px;flex:none;
+  font-variant-numeric:tabular-nums;
+}
+.rank-item:nth-child(1) .rank-no{color:var(--brand)}
+.rank-item:nth-child(2) .rank-no{color:var(--brand-2)}
+.rank-item:nth-child(3) .rank-no{color:var(--cyan)}
+.rank-item b{font-size:13.8px;flex:1;min-width:0;color:#fff}
+.rank-item span{font-size:12px;color:var(--text-3);flex:none}
+.rank-bar{
+  width:70px;height:5px;border-radius:3px;background:var(--panel-2);flex:none;overflow:hidden;
+}
+.rank-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--brand-2));border-radius:3px}
+
+/* 右辅助栏 */
+.aside{display:grid;gap:18px;position:sticky;top:calc(var(--notice-h) + var(--head-h) + 14px)}
+.panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:15px 15px 16px;
+}
+.panel h2{
+  font-size:13.5px;letter-spacing:1px;margin-bottom:11px;padding-bottom:9px;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:7px;
+}
+.panel h2::before{content:"";width:3px;height:13px;background:var(--brand);border-radius:2px}
+.hot-list li{margin-bottom:9px}
+.hot-list li:last-child{margin-bottom:0}
+.hot-list a{display:flex;gap:9px;font-size:13px;color:var(--text-2);line-height:1.5}
+.hot-list a:hover{color:#fff}
+.hot-list .n{
+  flex:none;width:17px;height:17px;border-radius:4px;background:var(--panel-2);
+  color:var(--text-3);font-size:11px;display:flex;align-items:center;justify-content:center;
+  font-weight:700;margin-top:2px;
+}
+.hot-list li:nth-child(-n+3) .n{background:rgba(255,90,60,.18);color:var(--brand-2)}
+.timeline li{
+  position:relative;padding-left:16px;padding-bottom:12px;
+  border-left:1px solid var(--line);margin-left:4px;
+}
+.timeline li:last-child{padding-bottom:0;border-left-color:transparent}
+.timeline li::before{
+  content:"";position:absolute;left:-4px;top:7px;width:7px;height:7px;
+  border-radius:50%;background:var(--brand);border:2px solid var(--bg);
+}
+.timeline b{display:block;font-size:12.8px;color:#fff;margin-bottom:2px}
+.timeline span{font-size:11.8px;color:var(--text-3);line-height:1.5;display:block}
+.filter-hint{font-size:12px;color:var(--text-3);line-height:1.6}
+
+/* 搜索无结果 */
+.no-result{
+  display:none;background:var(--panel);border:1px dashed var(--line);
+  border-radius:var(--radius-sm);padding:18px;text-align:center;
+  color:var(--text-3);font-size:13.5px;
+}
+.no-result.show{display:block}
+
+/* 页尾 */
+.footer{
+  border-top:1px solid var(--line);background:#080d12;margin-top:20px;
+}
+.footer-inner{max-width:var(--max);margin:0 auto;padding:36px 18px 24px}
+.footer-top{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:30px;margin-bottom:26px}
+.footer-brand .logo-text{font-size:17px;margin-bottom:10px}
+.footer-brand p{font-size:13px;color:var(--text-3);max-width:300px;line-height:1.7}
+.footer-col h3{font-size:13px;color:var(--text-2);margin-bottom:11px;letter-spacing:.5px}
+.footer-col a{display:block;font-size:12.8px;color:var(--text-3);margin-bottom:8px}
+.footer-col a:hover{color:var(--brand-2)}
+.footer-bottom{
+  border-top:1px solid var(--line);padding-top:16px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:12px;color:var(--text-3);
+}
+.footer-bottom span{line-height:1.7}
+
+@media(max-width:1100px){
+  .layout{grid-template-columns:170px minmax(0,1fr);}
+  .aside{grid-column:1/-1;position:static;grid-template-columns:repeat(2,minmax(0,1fr));}
+  .hero-inner{grid-template-columns:1fr 340px;gap:30px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:900px){
+  .nav{display:none}
+  .menu-btn{display:block}
+  .search-wrap input{width:150px}
+  .hero-inner{grid-template-columns:1fr;gap:26px}
+  .hero-visual{max-width:460px}
+  .layout{grid-template-columns:1fr}
+  .channels{position:static;display:flex;flex-wrap:wrap;gap:6px;padding:10px}
+  .channels h2{width:100%;padding:0 4px 8px}
+  .channels a{padding:6px 10px;background:var(--panel-2);border-radius:6px;font-size:12.5px}
+  .channels a .dot{display:none}
+  .updates{grid-template-columns:1fr}
+  .comments{grid-template-columns:1fr}
+  .aside{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr 1fr}
+}
+@media(max-width:740px){
+  .head-inner{gap:12px}
+  .search-wrap{display:none}
+  .btn-ghost{display:none}
+  .hero-inner{padding:32px 16px 30px}
+  .cards{grid-template-columns:1fr}
+  .cats{grid-template-columns:1fr 1fr}
+  .deep{padding:18px 16px}
+  .overview{padding:18px 16px}
+  .notice-link{display:none}
+  .footer-top{grid-template-columns:1fr}
+  .news-item img{width:84px;height:60px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice">
+  <div class="notice-inner">
+    <span class="notice-tag">片单更新</span>
+    <span class="notice-text">本周新增 <b>18</b> 部高清片源 ·《雾港回声》导演剪辑版上线 · 悬疑专区补档 6 部</span>
+    <a class="notice-link" href="#updates">查看更新 →</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="header">
+  <div class="head-inner">
+    <a class="logo" href="#top" aria-label="琪棋HD免费电影院首页">
+      <svg class="logo-mark" viewBox="0 0 40 40" role="img" aria-label="琪棋HD免费电影院标志">
+        <defs>
+          <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ff5a3c"/>
+            <stop offset="1" stop-color="#ffb03a"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="6" width="36" height="28" rx="7" fill="#1b2735" stroke="url(#lg)" stroke-width="2"/>
+        <path d="M16 14.5v11l9.5-5.5z" fill="url(#lg)"/>
+        <circle cx="31" cy="12" r="2.4" fill="#3fd0c9"/>
+        <rect x="7" y="10" width="3" height="3" rx="1" fill="#ffb03a" opacity=".8"/>
+      </svg>
+      <span class="logo-text">琪棋<em>HD</em>免费电影院</span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#pick">精选片单</a>
+      <a href="#updates">最新更新</a>
+      <a href="#cats">类型分类</a>
+      <a href="#deep">深度解析</a>
+      <a href="#faq">常见问答</a>
+      <a href="#rank">热度榜</a>
+    </nav>
+    <div class="head-actions">
+      <div class="search-wrap">
+        <input type="search" id="siteSearch" placeholder="搜索片名 / 类型" aria-label="搜索片名或类型">
+      </div>
+      <button class="btn-ghost" type="button" id="clearSearch">清除</button>
+      <a class="btn-solid" href="#pick">开始选片</a>
+      <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">☰</button>
+    </div>
+  </div>
+  <nav id="mobileNav" class="channels" style="display:none" aria-label="移动端导航"></nav>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-eyebrow">高清电影 · 免费在线观看 · 每日补档</span>
+      <h1>琪棋HD免费电影院</h1>
+      <p class="hero-desc">聚合院线新片、经典修复与冷门佳作的高清片源，按<b>类型、年份、地区</b>整理成可直接开看的片单。适合想在家一次性找齐<strong>悬疑、科幻、动作、剧情</strong>等方向片目、又不愿反复跳站比较的影迷。</p>
+      <div class="hero-cta">
+        <a class="btn-solid" href="#pick">浏览精选片单</a>
+        <a class="btn-ghost" href="#updates">看今日更新</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>2,860+</b><span>可看片源</span></div>
+        <div><b>18</b><span>本周新增</span></div>
+        <div><b>12</b><span>类型专区</span></div>
+        <div><b>4K</b><span>修复片最高画质</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="screen">
+        <img class="screen-img" src="https://picsum.photos/seed/qiqi-hero-screen01/800/450" width="800" height="450" alt="雾港回声电影主视觉画面">
+        <div class="hero-strip">
+          <img src="https://picsum.photos/seed/qiqi-strip-a02/400/250" width="400" height="250" loading="lazy" alt="长夜列车剧照">
+          <img src="https://picsum.photos/seed/qiqi-strip-b03/400/250" width="400" height="250" loading="lazy" alt="第七码头电影剧照">
+          <img src="https://picsum.photos/seed/qiqi-strip-c04/400/250" width="400" height="250" loading="lazy" alt="雪原信号动画电影画面">
+        </div>
+      </div>
+      <span class="hero-badge">今日主推 · 雾港回声</span>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="layout">
+
+    <!-- 左频道索引 -->
+    <aside class="channels" aria-label="频道索引">
+      <h2>频道索引</h2>
+      <a href="#pick"><span class="dot"></span>精选片单</a>
+      <a href="#updates"><span class="dot"></span>最新更新</a>
+      <a href="#cats"><span class="dot"></span>类型分类</a>
+      <a href="#deep"><span class="dot"></span>深度解析</a>
+      <a href="#guide"><span class="dot"></span>观影路径</a>
+      <a href="#faq"><span class="dot"></span>常见问答</a>
+      <a href="#comments"><span class="dot"></span>影迷评论</a>
+      <a href="#news"><span class="dot"></span>影视资讯</a>
+      <a href="#related"><span class="dot"></span>延伸推荐</a>
+      <a href="#rank"><span class="dot"></span>热度榜</a>
+    </aside>
+
+    <!-- 主内容 -->
+    <main class="main">
+
+      <!-- 1 主题领域概览 -->
+      <section class="block" id="overview">
+        <div class="block-head"><h2>高清电影在线观看领域概览</h2></div>
+        <div class="overview">
+          <p>所谓高清电影在线观看，核心在于<b>画质、片源完整度与打开即播</b>三件事。当前在线片源大致分为四类：院线下映后上线的商业新片，如《雾港回声》《第七码头》；经典修复版本，多为 2K 或 4K 重制；独立与电影节系作品；以及动画长片和剧集剪辑版。琪棋HD免费电影院按这四条线分别整理，避免不同类型的片目混在一个列表里。</p>
+          <p>从类型看，<b>悬疑推理、硬科幻、犯罪动作、现实剧情</b>是点播量最集中的四个方向。悬疑类偏好密闭空间与反转结构，科幻类看重世界观设定与视觉实现，动作类关注打斗调度与实拍比例，剧情类则更依赖表演与文本。近期值得关注的是《雾港回声》导演剪辑版补入 12 分钟删减段落、《雪原信号》动画长片上线 4K 版本，以及一批 1990 年代港产犯罪片完成修复上架。</p>
+          <p>对观众而言，判断一部片是否值得投入两小时，通常看三点：<b>版本是否完整</b>（有无删减、是否为导演版）、<b>画质是否达标</b>（1080P 起步，修复片看是否有噪点处理过度）、<b>字幕是否准确</b>（尤其科幻与法律题材的专业术语）。这三点比评分更能决定实际观看体验。</p>
+        </div>
+      </section>
+
+      <!-- 2 精选内容推荐 -->
+      <section class="block" id="pick">
+        <div class="block-head">
+          <h2>精选片单 · 本周值得打开的高清电影</h2>
+          <a class="more" href="#rank">按热度排序 →</a>
+        </div>
+        <div class="cards" id="cardGrid">
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/qiqi-wugang06/400/300" width="400" height="300" loading="lazy" alt="雾港回声电影海报">
+              <span class="card-type">悬疑</span><span class="card-score">8.7</span>
+            </div>
+            <div class="card-body">
+              <h3>雾港回声</h3>
+              <div class="tags"><span class="tag">导演剪辑版</span><span class="tag">密闭空间</span><span class="tag">反转</span></div>
+              <p>一艘停泊在雾港的货轮上，六名船员接连失踪。全片九成场景在船舱内完成，靠声音与光影制造压迫感，导演剪辑版补回了关键的第三幕动机段落。</p>
+              <div class="card-meta"><span>4K 修复</span><span>2小时18分</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/qiqi-diqimate07/400/300" width="400" height="300" loading="lazy" alt="第七码头电影海报">
+              <span class="card-type">犯罪动作</span><span class="card-score">8.2</span>
+            </div>
+            <div class="card-body">
+              <h3>第七码头</h3>
+              <div class="tags"><span class="tag">实拍打斗</span><span class="tag">卧底</span><span class="tag">港产</span></div>
+              <p>码头装卸区的一场三方交易引发连锁崩塌。动作戏八成实拍，起重机与集装箱调度是近年港产片里少见的空间设计，追车段落一镜到底约 90 秒。</p>
+              <div class="card-meta"><span>1080P</span><span>1小时56分</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/qiqi-changye08/400/300" width="400" height="300" loading="lazy" alt="长夜列车电影海报">
+              <span class="card-type">剧情</span><span class="card-score">8.5</span>
+            </div>
+            <div class="card-body">
+              <h3>长夜列车</h3>
+              <div class="tags"><span class="tag">公路片</span><span class="tag">群像</span><span class="tag">对白驱动</span></div>
+              <p>一趟横穿三省的通宵列车，八位乘客各自带着无法言说的目的。全片靠对话推进，车厢灯光随站点变化，被不少观众称为近年最好的群像文本。</p>
+              <div class="card-meta"><span>1080P</span><span>2小时04分</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/qiqi-xueyuan09/400/300" width="400" height="300" loading="lazy" alt="雪原信号动画电影画面">
+              <span class="card-type">动画科幻</span><span class="card-score">8.9</span>
+            </div>
+            <div class="card-body">
+              <h3>雪原信号</h3>
+              <div class="tags"><span class="tag">4K动画</span><span class="tag">末世</span><span class="tag">原声配乐</span></div>
+              <p>冰封纪元里，一名信号员收到来自废土的重复求救电波。手绘质感与三维场景结合，配乐由室内乐团实录，适合戴耳机看的一部动画长片。</p>
+              <div class="card-meta"><span>4K</span><span>1小时48分</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/qiqi-shisan10/400/300" width="400" height="300" loading="lazy" alt="十三号观测站电影海报">
+              <span class="card-type">硬科幻</span><span class="card-score">8.0</span>
+            </div>
+            <div class="card-body">
+              <h3>十三号观测站</h3>
+              <div class="tags"><span class="tag">太空站</span><span class="tag">科学顾问</span><span class="tag">硬设定</span></div>
+              <p>一座即将退役的深空观测站，三名值守人员发现数据异常。轨道力学与舱内失压处理有专业顾问参与，细节经得起推敲，适合喜欢硬设定的观众。</p>
+              <div class="card-meta"><span>1080P</span><span>2小时11分</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/qiqi-jiuri11/400/300" width="400" height="300" loading="lazy" alt="旧日照相馆电影海报">
+              <span class="card-type">现实剧情</span><span class="card-score">8.4</span>
+            </div>
+            <div class="card-body">
+              <h3>旧日照相馆</h3>
+              <div class="tags"><span class="tag">小城叙事</span><span class="tag">胶片质感</span><span class="tag">家庭</span></div>
+              <p>一间开了四十年的照相馆面临拆迁，店主整理底片时翻出整条街的旧事。全片用胶片拍摄，色调偏暖，节奏慢但不闷，适合安静看的一部片子。</p>
+              <div class="card-meta"><span>1080P</span><span>1小时42分</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/qiqi-hongchen12/400/300" width="400" height="300" loading="lazy" alt="红尘渡口电影海报">
+              <span class="card-type">武侠</span><span class="card-score">7.9</span>
+            </div>
+            <div class="card-body">
+              <h3>红尘渡口</h3>
+              <div class="tags"><span class="tag">修复版</span><span class="tag">刀马旦</span><span class="tag">1990年代</span></div>
+              <p>1994 年港产武侠片，渡口客栈一夜之间的恩怨清算。此次为 2K 修复，重新校色后夜景层次明显提升，打斗段落保留原声，没有后期配音替换。</p>
+              <div class="card-meta"><span>2K 修复</span><span>1小时33分</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/qiqi-shenhai13/400/300" width="400" height="300" loading="lazy" alt="深海异常电影海报">
+              <span class="card-type">惊悚</span><span class="card-score">7.6</span>
+            </div>
+            <div class="card-body">
+              <h3>深海异常</h3>
+              <div class="tags"><span class="tag">海底基地</span><span class="tag">生物惊悚</span><span class="tag">限时逃生</span></div>
+              <p>深海钻探平台失联七十二小时后，救援队下潜查看。密闭空间加生物惊悚的组合，前半段克制，后半段节奏加快，适合喜欢紧张感的观众。</p>
+              <div class="card-meta"><span>1080P</span><span>1小时51分</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/qiqi-chuntian14/400/300" width="400" height="300" loading="lazy" alt="春分之后电影海报">
+              <span class="card-type">爱情</span><span class="card-score">7.8</span>
+            </div>
+            <div class="card-body">
+              <h3>春分之后</h3>
+              <div class="tags"><span class="tag">长镜头</span><span class="tag">城市爱情</span><span class="tag">四季结构</span></div>
+              <p>以春分、夏至、秋分、冬至四个节点串起一段跨越两年的关系。大量自然光长镜头，城市街景随季节变化，是近年少见的克制型爱情片。</p>
+              <div class="card-meta"><span>1080P</span><span>1小时57分</span></div>
+            </div>
+          </article>
+        </div>
+        <div class="no-result" id="noResult">没有找到匹配的片名或类型，试试「悬疑」「动画」「雾港」等关键词。</div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="block" id="updates">
+        <div class="block-head">
+          <h2>最新更新 · 今日补档与上线动态</h2>
+          <span class="more">更新于 2026-11-29</span>
+        </div>
+        <div class="updates">
+          <div class="update-item"><span class="update-time">今日</span><div><b>雾港回声 · 导演剪辑版</b><span>补入 12 分钟第三幕动机段落，4K 版本同步上线。</span></div></div>
+          <div class="update-item"><span class="update-time">今日</span><div><b>雪原信号</b><span>动画长片 4K 版本完成上架，附原声配乐试听入口。</span></div></div>
+          <div class="update-item"><span class="update-time">今日</span><div><b>红尘渡口</b><span>1994 年港产武侠 2K 修复版补档，夜景重新校色。</span></div></div>
+          <div class="update-item"><span class="update-time">昨日</span><div><b>第七码头</b><span>新增国粤双语字幕轨，动作段落逐帧校对完成。</span></div></div>
+          <div class="update-item"><span class="update-time">昨日</span><div><b>长夜列车</b><span>1080P 片源替换，修复原版本第 47 分钟音画不同步。</span></div></div>
+          <div class="update-item"><span class="update-time">昨日</span><div><b>十三号观测站</b><span>加入科学顾问注释字幕，可选开启术语解释。</span></div></div>
+          <div class="update-item"><span class="update-time">2天前</span><div><b>旧日照相馆</b><span>胶片质感版本上线，附导演访谈短片 8 分钟。</span></div></div>
+          <div class="update-item"><span class="update-time">2天前</span><div><b>深海异常</b><span>惊悚专区补档，新增幕后特效分解视频。</span></div></div>
+          <div class="update-item"><span class="update-time">3天前</span><div><b>春分之后</b><span>四季结构章节标记上线，可按季节直接跳转。</span></div></div>
+          <div class="update-item"><span class="update-time">3天前</span><div><b>港产犯罪片修复专题</b><span>新增 6 部 1990 年代作品，统一 2K 修复标准。</span></div></div>
+        </div>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="block" id="cats">
+        <div class="block-head"><h2>类型分类 · 按方向找片</h2></div>
+        <div class="cats">
+          <a class="cat" href="#pick"><b>悬疑推理</b><span>密闭空间、反转结构、犯罪谜题</span></a>
+          <a class="cat" href="#pick"><b>硬核科幻</b><span>太空站、末世设定、科学顾问参与</span></a>
+          <a class="cat" href="#pick"><b>犯罪动作</b><span>实拍打斗、卧底、港产警匪</span></a>
+          <a class="cat" href="#pick"><b>现实剧情</b><span>小城叙事、家庭关系、群像文本</span></a>
+          <a class="cat" href="#pick"><b>动画长片</b><span>手绘质感、4K 版本、原声配乐</span></a>
+          <a class="cat" href="#pick"><b>武侠修复</b><span>1990 年代港产、2K 校色、刀马旦</span></a>
+          <a class="cat" href="#pick"><b>爱情文艺</b><span>长镜头、自然光、四季结构</span></a>
+          <a class="cat" href="#pick"><b>惊悚逃生</b><span>海底基地、生物惊悚、限时叙事</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block" id="deep">
+        <div class="block-head"><h2>深度解析 · 类型差异与版本判断</h2></div>
+        <div class="deep">
+          <h3>悬疑片与惊悚片的分界在哪里</h3>
+          <p>这两个类型经常被混在一起推荐，但观看预期完全不同。<b>悬疑</b>的核心是信息差：观众知道得比角色少，靠线索拼凑真相，《雾港回声》的船舱失踪案就是典型。而<b>惊悚</b>的核心是威胁感：观众往往比角色知道得更多，紧张来自“他们还没发现”，《深海异常》里救援队下潜的段落正是这种结构。</p>
+          <p>判断方法很简单：如果你在观影中不断问“到底是谁做的”，那是悬疑；如果你不断喊“快跑”，那是惊悚。两者的节奏设计、配乐密度、镜头长度都有明显差异。</p>
+
+          <h3>导演剪辑版与院线版的取舍</h3>
+          <p>剪辑版不等于更好，它通常意味着更长的叙事耐心和更完整的动机链。以《雾港回声》为例，院线版为了控制时长，删掉了第三幕一段关于船员过往的回忆，导致反转略显突兀；导演剪辑版补回这部分后，人物行为逻辑更成立，但前段节奏会变慢。</p>
+          <ul>
+            <li><b>优先看剪辑版</b>：第一次观看、在意人物动机是否成立的观众。</li>
+            <li><b>优先看院线版</b>：节奏优先、希望单次看完不中断的观众。</li>
+            <li><b>两版对照</b>：想研究剪辑如何影响叙事判断的影迷，建议先看院线版再看剪辑版。</li>
+          </ul>
+
+          <h3>修复片的画质判断标准</h3>
+          <p>经典修复不等于简单拉伸分辨率。真正合格的 2K 或 4K 修复，需要重新扫描原始底片、逐帧除尘、重新校色，并保留胶片颗粒感。《红尘渡口》这次修复的亮点在于夜景层次的还原，而不是把画面磨得过于干净。</p>
+          <p>反过来，如果一部老片修复后颗粒完全消失、皮肤像塑料，多半是降噪过度，反而损失了细节。判断时可以看暗部是否还有层次、高光是否溢出，这比看分辨率数字更可靠。</p>
+        </div>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="block" id="guide">
+        <div class="block-head"><h2>观影路径 · 从哪部开始看比较稳</h2></div>
+        <div class="steps">
+          <div class="step"><b>先定类型，再定片长</b><span>如果只有一小时四十分钟左右，优先看《旧日照相馆》或《红尘渡口》；有整晚时间再进《雾港回声》《长夜列车》这类两小时以上的文本型作品。</span></div>
+          <div class="step"><b>第一次接触硬科幻，从设定密度低的开始</b><span>《雪原信号》偏情感与视觉，《十三号观测站》偏技术细节。前者门槛更低，后者适合已经习惯科幻语汇的观众。</span></div>
+          <div class="step"><b>用版本信息筛选，而不是只看评分</b><span>同一部片可能有院线版、剪辑版、修复版三种。先确认版本，再看评分，能避免“评分很高但看的是删减版”的落差。</span></div>
+          <div class="step"><b>同类片比较时看三个维度</b><span>叙事结构是否完整、动作或特效是否实拍、字幕是否准确。三项都过关的片子，实际观看体验通常不会差。</span></div>
+          <div class="step"><b>动画长片建议戴耳机</b><span>《雪原信号》的配乐是室内乐团实录，环境音层次多，外放容易丢失细节。同类动画作品也可以按这个标准判断制作水准。</span></div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block" id="faq">
+        <div class="block-head"><h2>常见问答</h2></div>
+        <div class="faq">
+          <details>
+            <summary>悬疑类电影一般多久更新一批新片源？</summary>
+            <p>院线下映后通常需要 2 到 4 个月才会出现在线高清片源，悬疑类因为后期制作和审查环节，偶尔会更久。修复类作品没有固定周期，多集中在专题补档时一次性上线，比如这次的港产犯罪片修复专题就一次补了 6 部。</p>
+          </details>
+          <details>
+            <summary>导演剪辑版和院线版差别到底有多大？</summary>
+            <p>差别主要在时长和动机链。《雾港回声》剪辑版多出 12 分钟，集中在第三幕的人物回忆，补上后反转更成立。但也有些剪辑版只是加长镜头，对叙事没有实质影响，判断时可以看补回内容是否涉及关键情节。</p>
+          </details>
+          <details>
+            <summary>第一次看硬科幻，从哪部开始比较好？</summary>
+            <p>建议从《雪原信号》入手。它是动画形式，设定通过画面和配乐传达，不需要提前理解太多术语。看完如果对技术细节有兴趣，再去看《十三号观测站》，那部的轨道力学和舱内失压处理更专业。</p>
+          </details>
+          <details>
+            <summary>修复版画质怎么判断是不是真的提升了？</summary>
+            <p>看暗部层次和高光控制，而不是只看分辨率数字。合格的修复会保留胶片颗粒，夜景能看清细节；如果画面过于干净、人物皮肤失去质感，多半是降噪过度。可以对比修复前后的截图判断。</p>
+          </details>
+          <details>
+            <summary>悬疑和惊悚到底怎么区分？</summary>
+            <p>悬疑靠信息差，观众和角色一起找答案；惊悚靠威胁感，观众比角色更早发现危险。前者你会问“是谁做的”，后者你会想“快跑”。节奏上惊悚更依赖配乐和短镜头，悬疑更依赖线索铺陈。</p>
+          </details>
+          <details>
+            <summary>两小时以上的长片，怎么判断值不值得投入时间？</summary>
+            <p>先看版本是否完整，再看类型是否匹配你的耐心阈值。文本驱动型作品如《长夜列车》靠对话推进，适合能连续看完的时段；视觉驱动型如《雪原信号》可以分段看。片长本身不是问题，版本缺失才是。</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="block" id="comments">
+        <div class="block-head"><h2>影迷评论</h2><span class="more">共 1,284 条讨论</span></div>
+        <div class="comments">
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ffb03a">林</span><b>林间有雾</b><i>2小时前</i></div><p>《雾港回声》剪辑版补的那段回忆确实关键，院线版看完一直觉得动机有点跳，补上之后顺多了。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#3fd0c9">阿</span><b>阿岩看片</b><i>3小时前</i></div><p>《第七码头》的起重机打斗是真拍，看幕后才知道拍了十七天，这种动作设计现在不多见了。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ff5a3c">深</span><b>深海不眠</b><i>5小时前</i></div><p>《深海异常》前半段挺好，后半段有点赶，生物设计倒是比预期克制，没有乱堆特效。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#8fb3ff">冬</span><b>冬至之后</b><i>6小时前</i></div><p>《春分之后》的长镜头是真的自然光，看的时候一直在想摄影师怎么扛的机器。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#c9a0ff">老</span><b>老周聊片</b><i>8小时前</i></div><p>《红尘渡口》这次修复夜景层次明显好了，之前那版黑成一片，打斗都看不清。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ffd36e">雪</span><b>雪线以上</b><i>9小时前</i></div><p>《雪原信号》建议戴耳机，配乐是室内乐团实录，外放完全不是一个体验。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#7ee0b0">十</span><b>十三号值班员</b><i>11小时前</i></div><p>《十三号观测站》的失压处理有顾问参与，细节确实经得起推敲，就是节奏偏慢。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ff9fb0">长</span><b>长夜乘客</b><i>12小时前</i></div><p>《长夜列车》的群像写得好，八个人没有一个废角色，对话密度高但不累。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#8fd6ff">旧</span><b>旧日底片</b><i>14小时前</i></div><p>《旧日照相馆》节奏慢，但我看完坐了很久。胶片质感在大屏上看很舒服。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#d6c08f">码</span><b>码头装卸工</b><i>16小时前</i></div><p>港产犯罪片修复专题一次补六部，这波可以慢慢刷，希望后面还有更多。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#a8e0ff">硬</span><b>硬设定爱好者</b><i>18小时前</i></div><p>对比了《雪原信号》和《十三号观测站》，前者门槛确实低，推荐给刚入门的朋友。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ffb8a0">第</span><b>第一次看剪辑版</b><i>20小时前</i></div><p>第一次看《雾港回声》就是剪辑版，回头补了院线版，反而觉得院线版节奏更紧。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#b0ffd6">字</span><b>字幕校对员</b><i>22小时前</i></div><p>《十三号观测站》的术语注释字幕做得不错，科幻片要是都有这个就好了。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ffd6a0">四</span><b>四季看片</b><i>1天前</i></div><p>《春分之后》按季节标记章节很实用，想重看某个季节直接跳就行。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="block" id="news">
+        <div class="block-head"><h2>影视资讯</h2></div>
+        <div class="news">
+          <a class="news-item" href="#news">
+            <img src="https://picsum.photos/seed/qiqi-news-a15/600/400" width="600" height="400" loading="lazy" alt="雾港回声导演剪辑版上线资讯配图">
+            <div><b>《雾港回声》导演剪辑版上线，补回 12 分钟第三幕</b><span>剪辑版集中在人物回忆段落，反转动机更完整，4K 版本同步上线。</span><em>2026-11-29</em></div>
+          </a>
+          <a class="news-item" href="#news">
+            <img src="https://picsum.photos/seed/qiqi-news-b16/600/400" width="600" height="400" loading="lazy" alt="港产犯罪片修复专题资讯配图">
+            <div><b>港产犯罪片修复专题新增 6 部，统一 2K 标准</b><span>涵盖 1990 年代多部码头题材作品，夜景重新校色，保留胶片颗粒。</span><em>2026-11-28</em></div>
+          </a>
+          <a class="news-item" href="#news">
+            <img src="https://picsum.photos/seed/qiqi-news-c17/600/400" width="600" height="400" loading="lazy" alt="雪原信号原声配乐资讯配图">
+            <div><b>《雪原信号》原声配乐试听入口开放</b><span>室内乐团实录，共 14 首曲目，随 4K 版本一并上架。</span><em>2026-11-28</em></div>
+          </a>
+          <a class="news-item" href="#news">
+            <img src="https://picsum.photos/seed/qiqi-news-d18/600/400" width="600" height="400" loading="lazy" alt="十三号观测站术语注释字幕资讯配图">
+            <div><b>《十三号观测站》加入科学顾问注释字幕</b><span>可选开启术语解释，涵盖轨道力学与舱内失压处理说明。</span><em>2026-11-27</em></div>
+          </a>
+          <a class="news-item" href="#news">
+            <img src="https://picsum.photos/seed/qiqi-news-e19/600/400" width="600" height="400" loading="lazy" alt="长夜列车音画同步修复资讯配图">
+            <div><b>《长夜列车》片源替换，修复第 47 分钟音画不同步</b><span>1080P 版本重新压制，字幕轨同步校对完成。</span><em>2026-11-27</em></div>
+          </a>
+          <a class="news-item" href="#news">
+            <img src="https://picsum.photos/seed/qiqi-news-f20/600/400" width="600" height="400" loading="lazy" alt="旧日照相馆导演访谈短片资讯配图">
+            <div><b>《旧日照相馆》附导演访谈短片 8 分钟</b><span>谈胶片拍摄与整条街旧事的取材过程，随正片一并上线。</span><em>2026-11-26</em></div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block" id="related">
+        <div class="block-head"><h2>延伸推荐 · 相关方向与条目</h2></div>
+        <div class="related-tags">
+          <a href="#pick">密闭空间悬疑片</a>
+          <a href="#pick">太空站硬科幻</a>
+          <a href="#pick">港产码头犯罪片</a>
+          <a href="#pick">通宵列车群像</a>
+          <a href="#pick">末世动画长片</a>
+          <a href="#pick">胶片质感小城叙事</a>
+          <a href="#pick">1990 年代武侠修复</a>
+          <a href="#pick">四季结构爱情片</a>
+        </div>
+      </section>
+
+      <!-- 11 热度榜 -->
+      <section class="block" id="rank">
+        <div class="block-head"><h2>本周点播热度榜</h2><span class="more">按播放量统计</span></div>
+        <div class="rank">
+          <div class="rank-item"><span class="rank-no">1</span><b>雾港回声 · 导演剪辑版</b><span class="rank-bar"><i style="width:96%"></i></span><span>96</span></div>
+          <div class="rank-item"><span class="rank-no">2</span><b>雪原信号</b><span class="rank-bar"><i style="width:91%"></i></span><span>91</span></div>
+          <div class="rank-item"><span class="rank-no">3</span><b>第七码头</b><span class="rank-bar"><i style="width:87%"></i></span><span>87</span></div>
+          <div class="rank-item"><span class="rank-no">4</span><b>长夜列车</b><span class="rank-bar"><i style="width:82%"></i></span><span>82</span></div>
+          <div class="rank-item"><span class="rank-no">5</span><b>旧日照相馆</b><span class="rank-bar"><i style="width:76%"></i></span><span>76</span></div>
+          <div class="rank-item"><span class="rank-no">6</span><b>十三号观测站</b><span class="rank-bar"><i style="width:71%"></i></span><span>71</span></div>
+          <div class="rank-item"><span class="rank-no">7</span><b>红尘渡口 · 2K 修复</b><span class="rank-bar"><i style="width:65%"></i></span><span>65</span></div>
+          <div class="rank-item"><span class="rank-no">8</span><b>深海异常</b><span class="rank-bar"><i style="width:58%"></i></span><span>58</span></div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右辅助栏 -->
+    <aside class="aside" aria-label="辅助信息">
+      <div class="panel">
+        <h2>正在热播</h2>
+        <ul class="hot-list">
+          <li><a href="#pick"><span class="n">1</span>雾港回声 · 导演剪辑版</a></li>
+          <li><a href="#pick"><span class="n">2</span>雪原信号 4K 版</a></li>
+          <li><a href="#pick"><span class="n">3</span>第七码头</a></li>
+          <li><a href="#pick"><span class="n">4</span>长夜列车</a></li>
+          <li><a href="#pick"><span class="n">5</span>旧日照相馆</a></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h2>本周补档时间线</h2>
+        <ul class="timeline">
+          <li><b>11-29 剪辑版上线</b><span>雾港回声补回 12 分钟</span></li>
+          <li><b>11-28 修复专题</b><span>港产犯罪片新增 6 部</span></li>
+          <li><b>11-27 字幕更新</b><span>十三号观测站术语注释</span></li>
+          <li><b>11-26 访谈短片</b><span>旧日照相馆导演访谈</span></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h2>选片小提示</h2>
+        <p class="filter-hint">先确认版本（院线版 / 剪辑版 / 修复版），再看画质标注，最后参考评分。三项都吻合的片子，实际观看体验通常不会偏离预期。</p>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo-text">琪棋<em style="font-style:normal;color:#ff5a3c">HD</em>免费电影院</div>
+        <p>聚合高清电影在线观看与免费影视资源，按类型、版本与画质整理片单，帮助影迷快速定位可看内容。</p>
+      </div>
+      <div class="footer-col">
+        <h3>片单方向</h3>
+        <a href="#pick">悬疑推理</a>
+        <a href="#pick">硬核科幻</a>
+        <a href="#pick">犯罪动作</a>
+        <a href="#pick">动画长片</a>
+      </div>
+      <div class="footer-col">
+        <h3>内容栏目</h3>
+        <a href="#updates">最新更新</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">观影路径</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <div class="footer-col">
+        <h3>社区与榜单</h3>
+        <a href="#comments">影迷评论</a>
+        <a href="#news">影视资讯</a>
+        <a href="#related">延伸推荐</a>
+        <a href="#rank">热度榜</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>片源画质、版本与更新信息为示例内容，实际以站内标注为准。本站不提供下载，仅作在线观看整理。</span>
+      <span>© 2026 琪棋HD免费电影院 · 内容整理与社区讨论</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // 搜索筛选
+  var input = document.getElementById('siteSearch');
+  var grid = document.getElementById('cardGrid');
+  var noResult = document.getElementById('noResult');
+  var clearBtn = document.getElementById('clearSearch');
+
+  function filterCards(){
+    if(!grid) return;
+    var q = (input.value || '').trim().toLowerCase();
+    var cards = grid.querySelectorAll('.card');
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = !q || text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    if(noResult) noResult.classList.toggle('show', visible === 0);
+  }
+
+  if(input){
+    input.addEventListener('input', filterCards);
+  }
+  if(clearBtn){
+    clearBtn.addEventListener('click', function(){
+      if(input){ input.value = ''; filterCards(); input.focus(); }
+    });
+  }
+
+  // 移动端导航：复用频道索引
+  var menuBtn = document.getElementById('menuBtn');
+  var mobileNav = document.getElementById('mobileNav');
+  var channels = document.querySelector('.channels');
+
+  if(menuBtn && mobileNav && channels){
+    var clone = channels.cloneNode(true);
+    clone.removeAttribute('id');
+    clone.style.display = '';
+    clone.setAttribute('aria-label','移动端频道导航');
+    var h2 = clone.querySelector('h2');
+    if(h2) h2.remove();
+    mobileNav.innerHTML = clone.innerHTML;
+    mobileNav.style.position = 'absolute';
+    mobileNav.style.top = '100%';
+    mobileNav.style.left = '0';
+    mobileNav.style.right = '0';
+    mobileNav.style.background = '#0d141c';
+    mobileNav.style.borderBottom = '1px solid #243445';
+    mobileNav.style.margin = '0';
+    mobileNav.style.borderRadius = '0';
+    mobileNav.style.zIndex = '54';
+    mobileNav.style.padding = '10px 14px';
+    mobileNav.style.display = 'none';
+
+    menuBtn.addEventListener('click', function(){
+      var open = mobileNav.style.display !== 'none';
+      mobileNav.style.display = open ? 'none' : 'flex';
+      menuBtn.setAttribute('aria-expanded', String(!open));
+    });
+
+    mobileNav.addEventListener('click', function(e){
+      if(e.target.closest('a')){
+        mobileNav.style.display = 'none';
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+})();
+</script>
+</body>
+  </html>
